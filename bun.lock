@@ -25,7 +25,7 @@
         "react-icons": "^5.7.0",
         "reicon-react": "^1.2.6",
         "shiki": "^4.5.0",
-        "vocs": "latest",
+        "vocs": "2.12.0",
         "waku": "1.0.0-rc.2",
       },
       "devDependencies": {
@@ -101,7 +101,7 @@
     },
     "packages/keltra": {
       "name": "keltra",
-      "version": "0.1.16",
+      "version": "0.2.2",
       "bin": {
         "keltra": "./dist/cli/index.mjs",
       },
